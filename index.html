@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect - Gamified Campus Placement Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landingPage" class="page active">
+        <!-- Header -->
+        <header class="landing-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1>🚀 CampusConnect</h1>
+                        <span class="tagline">Level Up Your Placement Journey</span>
+                    </div>
+                    <nav class="header-nav">
+                        <button id="getStartedBtn" class="btn btn--primary">Start Your Quest</button>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">🎮 Gamified Campus Placement Experience</h1>
+                    <p class="hero-description">
+                        Level up your career journey! Earn XP, unlock achievements, compete on leaderboards, and get AI-powered guidance. 
+                        Transform your placement process into an exciting adventure.
+                    </p>
+                    <div class="hero-features">
+                        <div class="feature-highlight">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-text">
+                                <h3>XP & Levels</h3>
+                                <p>Earn points and level up from Freshman Explorer to Graduate Legend</p>
+                            </div>
+                        </div>
+                        <div class="feature-highlight">
+                            <div class="feature-icon">🏆</div>
+                            <div class="feature-text">
+                                <h3>Achievements & Badges</h3>
+                                <p>Unlock 20+ badges across profile, applications, and interview categories</p>
+                            </div>
+                        </div>
+                        <div class="feature-highlight">
+                            <div class="feature-icon">🤖</div>
+                            <div class="feature-text">
+                                <h3>AI Career Assistant</h3>
+                                <p>24/7 intelligent guidance for jobs, interviews, and career growth</p>
+                            </div>
+                        </div>
+                        <div class="feature-highlight">
+                            <div class="feature-icon">📊</div>
+                            <div class="feature-text">
+                                <h3>Live Leaderboards</h3>
+                                <p>Compete with peers across departments and skill categories</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-label">Students Leveled Up</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">15K+</div>
+                            <div class="stat-label">XP Points Earned</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">200+</div>
+                            <div class="stat-label">Badges Unlocked</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">92%</div>
+                            <div class="stat-label">Placement Success</div>
+                        </div>
+                    </div>
+                    <button id="heroGetStarted" class="btn btn--primary btn--lg">🚀 Begin Your Adventure</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gamification Features Section -->
+        <section class="gamification-features">
+            <div class="container">
+                <h2 class="section-title">🎯 Gamification Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card level-card">
+                        <div class="feature-icon">📈</div>
+                        <h3>Experience Points System</h3>
+                        <p>Earn XP for every action: profile completion (100 XP), job applications (50 XP), interviews (75 XP), and more!</p>
+                        <div class="xp-examples">
+                            <div class="xp-item">✅ Profile completion: +100 XP</div>
+                            <div class="xp-item">📝 Job application: +50 XP</div>
+                            <div class="xp-item">🎤 Interview attended: +75 XP</div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏅</div>
+                        <h3>Achievement Badge System</h3>
+                        <p>Unlock diverse badges across profile mastery, application success, and interview prowess categories.</p>
+                        <div class="sample-badges">
+                            <span class="badge-preview">👤 Profile Master</span>
+                            <span class="badge-preview">🚀 First Application</span>
+                            <span class="badge-preview">🎤 Interview Pro</span>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔥</div>
+                        <h3>Streaks & Challenges</h3>
+                        <p>Maintain daily login streaks and complete monthly challenges to boost your XP and climb the rankings.</p>
+                        <div class="challenge-preview">
+                            <div class="challenge-item">🔥 7-day login streak</div>
+                            <div class="challenge-item">🎯 5 applications this week</div>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏆</div>
+                        <h3>Dynamic Leaderboards</h3>
+                        <p>Compete on multiple leaderboards: overall XP, department rankings, weekly activity, and skill-based competitions.</p>
+                        <div class="leaderboard-types">
+                            <span class="lb-type">🌟 Overall Ranking</span>
+                            <span class="lb-type">🏢 Department Leaders</span>
+                            <span class="lb-type">⚡ Weekly Champions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Assistant Section -->
+        <section class="ai-assistant-section">
+            <div class="container">
+                <h2 class="section-title">🤖 AI Career Assistant</h2>
+                <div class="ai-features-grid">
+                    <div class="ai-feature">
+                        <div class="ai-icon">🎯</div>
+                        <h3>Smart Job Matching</h3>
+                        <p>AI analyzes your profile and recommends perfect-fit opportunities</p>
+                    </div>
+                    <div class="ai-feature">
+                        <div class="ai-icon">📝</div>
+                        <h3>Resume Optimization</h3>
+                        <p>Get instant feedback and suggestions to improve your resume</p>
+                    </div>
+                    <div class="ai-feature">
+                        <div class="ai-icon">🎤</div>
+                        <h3>Interview Preparation</h3>
+                        <p>Practice with AI mock interviews and receive personalized feedback</p>
+                    </div>
+                    <div class="ai-feature">
+                        <div class="ai-icon">📊</div>
+                        <h3>Skill Gap Analysis</h3>
+                        <p>Identify missing skills and get learning recommendations</p>
+                    </div>
+                    <div class="ai-feature">
+                        <div class="ai-icon">🔍</div>
+                        <h3>Company Research</h3>
+                        <p>Get insights about potential employers and interview tips</p>
+                    </div>
+                    <div class="ai-feature">
+                        <div class="ai-icon">💬</div>
+                        <h3>24/7 Support</h3>
+                        <p>Always-available career guidance and placement assistance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>🚀 Ready to Level Up Your Career?</h2>
+                    <p>Join the gamified placement revolution and unlock your potential!</p>
+                    <button id="ctaGetStarted" class="btn btn--primary btn--lg">Start Your Journey Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="landing-footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>🚀 CampusConnect</h4>
+                        <p>Gamifying career success, one student at a time</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <p>Email: hello@campusconnect.game<br>
+                        Phone: +91 (555) 123-GAME</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 CampusConnect. Level up your future!</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Login Page -->
+    <div id="loginPage" class="page">
+        <div class="login-container">
+            <div class="login-header">
+                <button id="backToHome" class="btn btn--outline btn--sm">← Back to Home</button>
+                <div class="login-title">
+                    <h1>🚀 CampusConnect</h1>
+                    <p>Sign in to continue your quest</p>
+                </div>
+            </div>
+            
+            <div class="login-form-container">
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" id="password" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="role" class="form-label">Role</label>
+                        <select id="role" class="form-control" required>
+                            <option value="">Select Your Role</option>
+                            <option value="student">🎓 Student</option>
+                            <option value="placement_cell">🏢 Placement Cell</option>
+                            <option value="faculty">👨‍🏫 Faculty Mentor</option>
+                            <option value="company">🏢 Company HR</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full-width">🚀 Sign In</button>
+                </form>
+                
+                <div class="demo-accounts">
+                    <h3>🎮 Demo Accounts</h3>
+                    <div class="demo-grid">
+                        <div class="demo-account featured-demo" data-email="john@student.edu" data-password="student123" data-role="student">
+                            <div class="demo-header">
+                                <strong>🎓 Student (Gamified)</strong>
+                                <div class="level-badge">Level 3 - Junior Achiever</div>
+                            </div>
+                            <div class="demo-stats">
+                                <span class="xp-display">🔥 1,850 XP</span>
+                                <span class="streak-display">⚡ 7-day streak</span>
+                            </div>
+                            <div class="demo-email">john@student.edu / student123</div>
+                        </div>
+                        <div class="demo-account" data-email="admin@college.edu" data-password="admin123" data-role="placement_cell">
+                            <strong>🏢 Placement Cell</strong><br>
+                            admin@college.edu / admin123
+                        </div>
+                        <div class="demo-account" data-email="prof@college.edu" data-password="faculty123" data-role="faculty">
+                            <strong>👨‍🏫 Faculty</strong><br>
+                            prof@college.edu / faculty123
+                        </div>
+                        <div class="demo-account" data-email="hr@techcorp.com" data-password="company123" data-role="company">
+                            <strong>🏢 Company HR</strong><br>
+                            hr@techcorp.com / company123
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <div id="dashboardPage" class="page">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="header-left">
+                        <h2>🚀 CampusConnect</h2>
+                        <span id="welcomeUser" class="welcome-text"></span>
+                    </div>
+                    <div class="header-right">
+                        <button id="aiChatBtn" class="btn btn--primary btn--sm">
+                            🤖 AI Assistant
+                        </button>
+                        <button id="notificationBtn" class="btn btn--outline btn--sm">
+                            <span id="notificationCount" class="notification-badge hidden">0</span>
+                            🔔 Notifications
+                        </button>
+                        <button id="themeToggle" class="btn btn--outline btn--sm">🌓</button>
+                        <button id="logoutBtn" class="btn btn--secondary btn--sm">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Gamification Status Bar (Student Only) -->
+        <div id="gamificationBar" class="gamification-bar hidden">
+            <div class="container">
+                <div class="gamification-content">
+                    <div class="level-info">
+                        <div class="level-display">
+                            <span class="level-icon">🏅</span>
+                            <span class="level-text">Level <span id="currentLevel">3</span></span>
+                            <span class="level-title" id="levelTitle">Junior Achiever</span>
+                        </div>
+                        <div class="xp-display">
+                            <span class="xp-current" id="currentXP">1,850</span>
+                            <span class="xp-separator">/</span>
+                            <span class="xp-next" id="nextLevelXP">2,500</span>
+                            <span class="xp-label">XP</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="xp-progress-bar">
+                            <div class="xp-progress-fill" id="xpProgressFill"></div>
+                        </div>
+                    </div>
+                    <div class="streak-info">
+                        <div class="streak-display">
+                            <span class="streak-icon">🔥</span>
+                            <span class="streak-count" id="streakCount">7</span>
+                            <span class="streak-label">day streak</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav id="navigation" class="app-nav">
+            <div class="container">
+                <div id="navMenu" class="nav-menu">
+                    <!-- Navigation items will be populated by JavaScript -->
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container">
+                <!-- Dashboard Content -->
+                <div id="dashboardView" class="view active">
+                    <div id="dashboardContent">
+                        <!-- Dynamic dashboard content -->
+                    </div>
+                </div>
+
+                <!-- Profile View -->
+                <div id="profileView" class="view hidden">
+                    <div class="profile-container">
+                        <h2>📊 Profile Management</h2>
+                        <div id="profileContent">
+                            <!-- Dynamic profile content -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jobs View -->
+                <div id="jobsView" class="view hidden">
+                    <div class="jobs-container">
+                        <div class="jobs-header">
+                            <h2>💼 Job Opportunities</h2>
+                            <div class="jobs-actions">
+                                <input type="text" id="jobSearch" class="form-control" placeholder="🔍 Search jobs...">
+                                <button id="addJobBtn" class="btn btn--primary btn--sm hidden">➕ Post New Job</button>
+                            </div>
+                        </div>
+                        <div id="jobsContent" class="jobs-grid">
+                            <!-- Dynamic job listings -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Applications View -->
+                <div id="applicationsView" class="view hidden">
+                    <div class="applications-container">
+                        <h2>📝 Applications</h2>
+                        <div id="applicationsContent">
+                            <!-- Dynamic applications content -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leaderboard View -->
+                <div id="leaderboardView" class="view hidden">
+                    <div class="leaderboard-container">
+                        <h2>🏆 Leaderboards</h2>
+                        <div id="leaderboardContent">
+                            <!-- Dynamic leaderboard content -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements View -->
+                <div id="achievementsView" class="view hidden">
+                    <div class="achievements-container">
+                        <h2>🏅 Achievements & Badges</h2>
+                        <div id="achievementsContent">
+                            <!-- Dynamic achievements content -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quests View -->
+                <div id="questsView" class="view hidden">
+                    <div class="quests-container">
+                        <h2>🎯 Active Quests</h2>
+                        <div id="questsContent">
+                            <!-- Dynamic quests content -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics View -->
+                <div id="analyticsView" class="view hidden">
+                    <div class="analytics-container">
+                        <h2>📊 Analytics Dashboard</h2>
+                        <div class="analytics-grid">
+                            <div class="analytics-card">
+                                <h3>Placement Statistics</h3>
+                                <div id="placementChart" class="chart-container" style="position: relative; height: 300px;">
+                                    <canvas></canvas>
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h3>Application Status</h3>
+                                <div id="applicationChart" class="chart-container" style="position: relative; height: 300px;">
+                                    <canvas></canvas>
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h3>Key Metrics</h3>
+                                <div id="keyMetrics" class="metrics-grid">
+                                    <!-- Dynamic metrics -->
+                                </div>
+                            </div>
+                            <div class="analytics-card">
+                                <h3>Salary Distribution</h3>
+                                <div id="salaryChart" class="chart-container" style="position: relative; height: 300px;">
+                                    <canvas></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interview View -->
+                <div id="interviewView" class="view hidden">
+                    <div class="interview-container">
+                        <h2>🎤 Interview Management</h2>
+                        <div id="interviewContent">
+                            <!-- Dynamic interview content -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- AI Chatbot -->
+        <div id="aiChatbot" class="chatbot-container hidden">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <span class="chatbot-avatar">🤖</span>
+                    <div class="chatbot-info">
+                        <h3>AI Career Assistant</h3>
+                        <span class="chatbot-status">Online - Ready to help!</span>
+                    </div>
+                </div>
+                <button id="closeChatbot" class="btn btn--outline btn--sm">✕</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <!-- Dynamic chat messages -->
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatInput" class="form-control" placeholder="Ask me anything about your career...">
+                <button id="sendChatBtn" class="btn btn--primary btn--sm">Send</button>
+            </div>
+        </div>
+
+        <!-- Notifications Panel -->
+        <div id="notificationsPanel" class="notifications-panel hidden">
+            <div class="notifications-header">
+                <h3>🔔 Notifications</h3>
+                <button id="closeNotifications" class="btn btn--outline btn--sm">Close</button>
+            </div>
+            <div id="notificationsList" class="notifications-list">
+                <!-- Dynamic notifications -->
+            </div>
+        </div>
+
+        <!-- Achievement Popup -->
+        <div id="achievementPopup" class="achievement-popup hidden">
+            <div class="achievement-content">
+                <div class="achievement-icon">🏆</div>
+                <div class="achievement-info">
+                    <h3 id="achievementTitle">Achievement Unlocked!</h3>
+                    <p id="achievementDescription">Great job on reaching this milestone!</p>
+                    <div class="achievement-xp">+<span id="achievementXP">50</span> XP</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Level Up Popup -->
+        <div id="levelUpPopup" class="level-up-popup hidden">
+            <div class="level-up-content">
+                <div class="level-up-animation">🎉</div>
+                <h2>Level Up!</h2>
+                <div class="new-level-info">
+                    <div class="level-display large">
+                        <span class="level-icon">🏅</span>
+                        <span class="level-text">Level <span id="newLevel">4</span></span>
+                    </div>
+                    <div class="level-title" id="newLevelTitle">Senior Master</div>
+                </div>
+                <button id="closeLevelUp" class="btn btn--primary">Continue</button>
+            </div>
+        </div>
+
+        <!-- Modals -->
+        <div id="jobApplicationModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>📝 Apply for Job</h3>
+                    <button id="closeJobModal" class="btn btn--outline btn--sm">×</button>
+                </div>
+                <div class="modal-body">
+                    <div id="jobApplicationForm">
+                        <!-- Dynamic job application form -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="jobPostingModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>➕ Post New Job</h3>
+                    <button id="closeJobPostingModal" class="btn btn--outline btn--sm">×</button>
+                </div>
+                <div class="modal-body">
+                    <form id="jobPostingForm">
+                        <div class="form-group">
+                            <label class="form-label">Job Title</label>
+                            <input type="text" name="title" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Company</label>
+                            <input type="text" name="company" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Department</label>
+                            <select name="department" class="form-control" required>
+                                <option value="">Select Department</option>
+                                <option value="Computer Science">Computer Science</option>
+                                <option value="Information Technology">Information Technology</option>
+                                <option value="Electronics">Electronics</option>
+                                <option value="Mechanical">Mechanical</option>
+                                <option value="Civil">Civil</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Minimum CGPA</label>
+                            <input type="number" name="minCGPA" class="form-control" step="0.1" min="0" max="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Salary (per month)</label>
+                            <input type="number" name="salary" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Location</label>
+                            <input type="text" name="location" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Required Skills (comma-separated)</label>
+                            <input type="text" name="skills" class="form-control" placeholder="e.g., JavaScript, React, Node.js" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Application Deadline</label>
+                            <input type="date" name="deadline" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Job Description</label>
+                            <textarea name="description" class="form-control" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Post Job</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
